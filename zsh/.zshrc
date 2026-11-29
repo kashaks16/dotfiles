@@ -76,3 +76,16 @@ function _lazygit_widget() {
 }
 zle -N _lazygit_widget
 bindkey '^[g' _lazygit_widget
+
+# Fastfetch on interactive shell start
+if [[ -o interactive ]] && command -v fastfetch >/dev/null 2>&1; then
+  fastfetch
+fi
+
+if [[ -o interactive ]] && command -v fastfetch >/dev/null 2>&1; then
+  fastfetch
+fi
+
+if [[ -o interactive ]] && command -v fastfetch >/dev/null 2>&1; then
+  fastfetch
+fi
