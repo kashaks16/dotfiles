@@ -1,0 +1,66 @@
+{
+    "layer": "top",
+    "position": "top",
+    "reload_style_on_change": true,
+    "modules-left": [
+        "custom/logo",
+        "hyprland/window"
+    ],
+    "modules-center": [
+        "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "tray",
+        "wireplumber",
+        "clock"
+    ],
+    "custom/logo": {
+        "format": "󰣇",
+        "tooltip": false
+    },
+    "hyprland/window": {
+        "format": "{class}",
+        "icon": true,
+        "icon-size": 16,
+        "separate-outputs": true,
+        "rewrite": {
+            "com.mitchellh.ghostty": "Ghostty",
+            "firefox": "Firefox",
+            "org.telegram.desktop": "Telegram",
+            "vesktop": "Vesktop",
+            "nemo": "Nemo",
+            "steam": "Steam",
+            "mpv": "mpv",
+            "": ""
+        }
+    },
+    "hyprland/workspaces": {
+        "format": "",
+        "persistent-workspaces": {
+            "*": [
+                1,
+                2,
+                3,
+                4,
+                5
+            ]
+        }
+    },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    },
+    "wireplumber": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "  Muted",
+        "format-icons": ["", "", ""],
+        "scroll-step": 5,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-click-right": "pavucontrol",
+        "tooltip-format": "{node_name} ({volume}%)"
+    },
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "{:%A, %d.%m.%Y}"
+    }
+}

@@ -1,0 +1,109 @@
+* {
+    font-size: 14px;
+    font-family: "CodeNewRoman Nerd Font Propo", "Symbols Nerd Font";
+}
+
+window#waybar {
+    all: unset;
+}
+
+.modules-center {
+    padding: 8px 10px;
+    margin: 10px 0px 5px 0px;
+    border-radius: 12px;
+    background: rgba(14, 14, 16, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+#workspaces {
+    padding: 0px;
+    margin: 0px;
+}
+
+#workspaces button {
+    all: unset;
+    min-width: 14px;
+    min-height: 10px;
+    padding: 0px;
+    margin: 0px 4px;
+    border-radius: 999px;
+    background: #52525b;
+    transition: all 0.25s cubic-bezier(0.2, 0.9, 0.25, 1.0);
+}
+
+#workspaces button:hover {
+    background: #a1a1aa;
+}
+
+#workspaces button.active {
+    min-width: 28px;
+    background: #f4f4f5;
+}
+
+#workspaces button.empty {
+    background: #27272a;
+}
+
+#workspaces button.empty.active {
+    min-width: 28px;
+    background: #f4f4f5;
+}
+
+.modules-right {
+    margin: 10px 12px 5px 0px;
+}
+
+#custom-logo,
+#wireplumber,
+#clock,
+#window,
+#tray {
+    padding: 6px 12px;
+    border-radius: 12px;
+    background: rgba(14, 14, 16, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    color: #e4e4e7;
+    font-weight: bold;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+#custom-logo {
+    margin: 10px 0px 5px 12px;
+    padding: 6px 13px;
+    font-size: 16px;
+    color: #f4f4f5;
+}
+
+#wireplumber,
+#tray {
+    margin-right: 8px;
+}
+
+#wireplumber.muted {
+    color: #71717a;
+}
+
+window#waybar.empty #window {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
+#window {
+    margin: 10px 0px 5px 8px;
+}
+
+#window image {
+    margin-right: 8px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
