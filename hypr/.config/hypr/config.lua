@@ -8,27 +8,33 @@ hl.config({
         layout = "dwindle",
         ["col.active_border"] = "0xccd4d4d8",
         ["col.inactive_border"] = "0xcc27272a",
-    },
+		},
     decoration = {
-        rounding = 10,
-        active_opacity = 0.78,
-        inactive_opacity = 0.65,
+        rounding = 15,
+        active_opacity = 0.70,
+        inactive_opacity = 0.50,
         fullscreen_opacity = 1.0,
-        shadow = { enabled = false },
+        shadow = {
+                    enabled = true,
+                    range = 16,
+                    render_power = 3,
+                    color = "0x99000000",
+                    color_inactive = "0x55000000",
+		},
         blur = {
             enabled = true,
             size = 6,
             passes = 2,
             ignore_opacity = true,
             new_optimizations = true,
-        },
-    },
+		},
+		},
     animations = { enabled = true },
     cursor = {
         no_hardware_cursors = false,
         inactive_timeout = 0,
         default_monitor = "DP-1",
-    },
+		},
     input = {
         kb_layout = "us,ua",
         kb_options = "grp:alt_shift_toggle",
@@ -37,7 +43,7 @@ hl.config({
         follow_mouse = 1,
         repeat_delay = 300,
         repeat_rate = 25,
-    },
+    	},
     misc = {
         disable_hyprland_logo = true,
         disable_splash_rendering = true,
@@ -48,7 +54,7 @@ hl.config({
     },
 })
 
-hl.window_rule({ match = { class = "fuzzel" }, opacity = "1.0 override" })
+hl.window_rule({ match = { class = "fuzzel" }, opacity = "0.78 override" })
 hl.layer_rule({ name = "slurp-noanim", match = { namespace = "selection" }, no_anim = true, blur = false })
 hl.layer_rule({ name = "fuzzel-blur", match = { namespace = "launcher" }, blur = true, ignore_alpha = 0.2 })
 
@@ -76,8 +82,3 @@ hl.layer_rule({
 hl.window_rule({ match = { title = "Clipboard Preview" }, float = true, center = true, size = "1280 720" })
 hl.layer_rule({ name = "mako-blur", match = { namespace = "notifications" }, blur = true, ignore_alpha = 0.2 })
 hl.layer_rule({ name = "mako-anim", match = { namespace = "notifications" }, animation = "popin 85%" })
-hl.layer_rule({ name = "mako-blur", match = { namespace = "notifications" }, blur = true, ignore_alpha = 0.2 })
-hl.layer_rule({ name = "mako-anim", match = { namespace = "notifications" }, animation = "popin 85%" })
-
--- Nemo graphite glass
-hl.window_rule({ name = "nemo-opacity", match = { class = "^(nemo)$" }, opacity = "0.90 0.84" })

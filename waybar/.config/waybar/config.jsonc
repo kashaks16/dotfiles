@@ -11,7 +11,7 @@
     ],
     "modules-right": [
         "tray",
-        "wireplumber",
+        "pulseaudio/slider",
         "clock"
     ],
     "custom/logo": {
@@ -37,27 +37,18 @@
     "hyprland/workspaces": {
         "format": "",
         "persistent-workspaces": {
-            "*": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
+            "*": [ 1, 2, 3, 4, 5 ]
         }
     },
     "tray": {
         "icon-size": 16,
         "spacing": 10
     },
-    "wireplumber": {
-        "format": "{icon}  {volume}%",
-        "format-muted": "  Muted",
-        "format-icons": ["", "", ""],
-        "scroll-step": 5,
-        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
-        "on-click-right": "pavucontrol",
-        "tooltip-format": "{node_name} ({volume}%)"
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "scroll-step": 2,
+        "orientation": "horizontal"
     },
     "clock": {
         "format": "{:%H:%M}",

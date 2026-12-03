@@ -1,0 +1,9 @@
+[user]
+	name = archkashak
+	email = твоя_пошта@example.com
+[core]
+	pager = cat
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
