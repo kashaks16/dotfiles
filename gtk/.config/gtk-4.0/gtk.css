@@ -1,0 +1,90 @@
+@define-color theme_bg_color #0e0e10;
+@define-color theme_fg_color #f4f4f5;
+@define-color theme_base_color #0e0e10;
+@define-color theme_text_color #f4f4f5;
+@define-color theme_selected_bg_color #27272a;
+@define-color theme_selected_fg_color #ffffff;
+@define-color insensitive_bg_color #121215;
+@define-color insensitive_fg_color #71717a;
+@define-color borders rgba(255, 255, 255, 0.08);
+@define-color accent_color #e4e4e7;
+@define-color accent_bg_color #27272a;
+@define-color accent_fg_color #ffffff;
+
+window, .background {
+    background-color: rgba(14, 14, 16, 0.88);
+    color: #f4f4f5;
+}
+
+headerbar, .titlebar, toolbar, menubar, .primary-toolbar {
+    background-color: rgba(18, 18, 21, 0.90);
+    background-image: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+}
+
+.nemo-window .sidebar,
+.nemo-places-sidebar,
+placessidebar {
+    background-color: rgba(12, 12, 14, 0.82);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nemo-window .sidebar row:selected,
+placessidebar row:selected,
+.view:selected,
+iconview:selected,
+treeview.view:selected {
+    background-color: rgba(244, 244, 245, 0.16);
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+.nemo-window .view,
+.nemo-window iconview,
+.nemo-window treeview.view {
+    background-color: transparent;
+    color: #e4e4e7;
+}
+
+entry, button {
+    background-color: rgba(24, 24, 27, 0.85);
+    background-image: none;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 8px;
+    color: #f4f4f5;
+    box-shadow: none;
+}
+
+button:hover {
+    background-color: rgba(39, 39, 42, 0.95);
+}
+
+scrollbar slider {
+    background-color: rgba(113, 113, 122, 0.45);
+    border-radius: 999px;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(228, 228, 231, 0.75);
+}
+
+popover.background {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+popover.background > contents {
+    background-color: rgba(18, 18, 21, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 10px;
+    padding: 6px;
+    box-shadow: none;
+}
+
+popover.background modelbutton:hover {
+    background-color: rgba(244, 244, 245, 0.14);
+    border-radius: 6px;
+}
