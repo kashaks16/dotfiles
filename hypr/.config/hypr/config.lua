@@ -11,13 +11,13 @@ hl.config({
 		},
     decoration = {
         rounding = 15,
-        active_opacity = 0.70,
-        inactive_opacity = 0.50,
+        active_opacity = 0.60,
+        inactive_opacity = 0.40,
         fullscreen_opacity = 1.0,
         shadow = {
                     enabled = true,
                     range = 16,
-                    render_power = 3,
+                    render_power = 4,
                     color = "0x99000000",
                     color_inactive = "0x55000000",
 		},

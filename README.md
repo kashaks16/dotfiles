@@ -4,7 +4,7 @@ Minimal Arch Linux setup (~1.2 GB idle RAM) built around Hyprland (modular Lua),
 
 ## Stack
 
-- **WM:** Hyprland (modular Lua config)
+- **WM / Lock:** Hyprland (modular Lua config), Hyprlock
 - **Bar / Launcher:** Waybar, Fuzzel, Mako
 - **Terminal / Shell:** Ghostty, Zsh, Starship, Yazi, Lazygit, btop
 - **GPU:** Auto-detects NVIDIA (`nvidia`, `LIBVA_DRIVER_NAME=nvidia`) and Intel (`mesa`, `vulkan-intel`, `intel-media-driver`, `LIBVA_DRIVER_NAME=iHD`)
@@ -48,3 +48,4 @@ The script installs official and AUR packages (bootstraps `yay-bin` if missing),
 ## Screenshots
 
 ![Desktop](assets/screenshot-github.png)
+![Launcher](assets/screenshot-fuzzel-github.png)
