@@ -49,3 +49,4 @@ The script installs official and AUR packages (bootstraps `yay-bin` if missing),
 
 ![Desktop](assets/screenshot-github.png)
 ![Launcher](assets/screenshot-fuzzel-github.png)
+![Music Player](assets/screenshot-tauon-github.png)
