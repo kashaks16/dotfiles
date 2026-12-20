@@ -1,0 +1,11 @@
+[Unit]
+Description=Lock screen on Hyprland startup
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/hyprlock
+
+[Install]
+WantedBy=graphical-session.target

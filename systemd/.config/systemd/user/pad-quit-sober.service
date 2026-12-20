@@ -1,0 +1,12 @@
+[Unit]
+Description=Gamepad Combo Quit Sober
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/pad-quit-sober.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target
