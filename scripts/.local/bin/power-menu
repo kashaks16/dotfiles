@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if pgrep -x fuzzel >/dev/null 2>&1; then
+  pkill -x fuzzel
+  exit 0
+fi
+
+choice=$(printf "  Shutdown\n  Reboot\n  Suspend\n󰍃  Logout" | fuzzel --dmenu --lines=4 --width=22 --prompt="Power: " || true)
+
+[ -z "$choice" ] && exit 0
+
+case "$choice" in
+  *"Shutdown"*)
+    systemctl poweroff
+    ;;
+  *"Reboot"*)
+    systemctl reboot
+    ;;
+  *"Suspend"*)
+    systemctl suspend
+    ;;
+  *"Logout"*)
+    hyprctl 'hl.dsp.exit()' 2>/dev/null || loginctl terminate-user "$USER"
+    ;;
+esac
