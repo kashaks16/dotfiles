@@ -1,15 +1,9 @@
-android-platform
-android-sdk-build-tools
-android-sdk-cmdline-tools-latest
 bibata-cursor-theme-bin
-elyprismlauncher-bin
 hydra-launcher-bin
 otf-code-new-roman
 papirus-folders-git
 postgresql16
 pyprland
 python-pywal16
-vesktop-bin
 xwayland-satellite-git
 yay-bin
-zen-browser-bin

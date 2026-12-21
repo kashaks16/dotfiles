@@ -7,7 +7,6 @@ atomicparsley
 base
 base-devel
 bat
-blender
 bluetui
 bluez
 bluez-utils
@@ -55,7 +54,6 @@ libreoffice-fresh
 linux-firmware
 linux-zen
 linux-zen-headers
-ly
 mako
 memtester
 micro

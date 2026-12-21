@@ -1,3 +1,10 @@
+hl.monitor({
+	output = "",
+	mode = "highrr",
+	position = "auto",
+	scale = 1,
+})
+
 hl.config({
     general = {
         gaps_in = 3,

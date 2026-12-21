@@ -4,6 +4,7 @@ local function has_nvidia()
     f:close()
     return true
   end
+
   local p = io.popen("lspci -nn 2>/dev/null | grep -E 'VGA|3D|Display' | grep -qi 'nvidia' && echo yes")
   if p then
     local out = p:read("*a") or ""
@@ -12,6 +13,7 @@ local function has_nvidia()
       return true
     end
   end
+
   return false
 end
 
@@ -20,6 +22,11 @@ hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("XCURSOR_SIZE", "16")
 hl.env("HYPRCURSOR_SIZE", "16")
+
+hl.env("XDG_CURRENT_DESKTOP", "Hyprland")
+hl.env("XDG_SESSION_TYPE", "wayland")
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("GTK_THEME", "Adwaita:dark")
 
 if has_nvidia() then
   hl.env("LIBVA_DRIVER_NAME", "nvidia")
